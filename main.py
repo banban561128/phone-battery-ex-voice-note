@@ -30,6 +30,8 @@ def validate(entry: str) -> None:
         raise ValueError("entry must be a single line")
     if entry != entry.strip():
         raise ValueError("entry must not have leading/trailing whitespace")
+    if "  " in entry:
+        raise ValueError("entry must not contain double spaces")
     if not 1 <= len(entry) <= 200:
         raise ValueError(f"entry must be 1-200 characters, got {len(entry)}")
     if len(entry.split()) > 25:
@@ -42,6 +44,7 @@ def main() -> int:
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY + "\n")
     print(ENTRY)
+    print(f"[{len(ENTRY)} characters, {len(ENTRY.split())} words]")
     return 0
 
 
