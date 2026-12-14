@@ -1,8 +1,8 @@
 # I Would Do It Again
 
 [![make.fun bounty](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
-[![rank](https://make.fun/badge/banban561128/phone-battery-ex-voice-note/rank.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
-[![reward](https://make.fun/badge/banban561128/phone-battery-ex-voice-note/reward.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
+[![rank](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/banban561128/phone-battery-ex-voice-note/rank.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
+[![reward](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/banban561128/phone-battery-ex-voice-note/reward.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
 
 Entry for the make.fun competition **"What Your Phone Battery Really Thinks of You Wins"** ([bounty](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)): at most 200 characters and 25 words, written in first person as a phone battery at its last 3%.
 
